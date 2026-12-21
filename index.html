@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunosu プライバシーポリシー</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #F9F9F7;
+    color: #2B2B2B;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+    font-size: 16px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+  main { max-width: 40em; margin: 0 auto; padding: 2.5em 1.25em 4em; }
+  header { border-bottom: 1px solid #DCDCD6; padding-bottom: 1.25em; margin-bottom: 1.75em; }
+  .app { margin: 0; font-size: 0.95em; letter-spacing: 0.08em; color: #5E5E5A; }
+  h1 { margin: 0.2em 0 0.8em; font-size: 1.6em; line-height: 1.4; font-weight: 700; }
+  dl.meta { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 0.15em 1em; font-size: 0.95em; }
+  dl.meta dt { color: #5E5E5A; }
+  dl.meta dd { margin: 0; }
+  h2 { font-size: 1.2em; line-height: 1.5; margin: 2.2em 0 0.6em; padding-top: 0.2em; }
+  p, ul { margin: 0 0 1em; }
+  ul { padding-left: 1.3em; }
+  li { margin: 0.35em 0; }
+  li ul { margin: 0.35em 0 0; }
+  strong { font-weight: 700; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: #EFEFEA;
+    padding: 0.05em 0.3em;
+    border-radius: 3px;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 1.2em; font-size: 0.95em; }
+  th, td { text-align: left; vertical-align: top; padding: 0.6em 0.6em; border-bottom: 1px solid #DCDCD6; }
+  thead th { border-bottom: 2px solid #C9C9C2; font-weight: 700; }
+  tbody th { font-weight: 700; width: 13em; }
+  @media (max-width: 30em) {
+    main { padding: 1.75em 1em 3em; }
+    h1 { font-size: 1.4em; }
+    table, thead, tbody, tr, th, td { display: block; width: auto; }
+    thead { display: none; }
+    tr { border-bottom: 1px solid #DCDCD6; padding: 0.5em 0; }
+    th, td { border: 0; padding: 0.15em 0; }
+    tbody th { width: auto; }
+  }
+  footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid #DCDCD6; font-size: 0.85em; color: #5E5E5A; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="app">Sunosu</p>
+  <h1>Sunosu プライバシーポリシー</h1>
+  <dl class="meta">
+    <dt>運営者</dt><dd>Joshtar</dd>
+    <dt>連絡先</dt><dd><a href="mailto:sprt4apps+sunosu@gmail.com">sprt4apps+sunosu@gmail.com</a></dd>
+    <dt>施行日</dt><dd>2026年12月22日</dd>
+  </dl>
+</header>
+
+<p>Sunosu（以下「本アプリ」）は、日記を書くための Android アプリです。日記はとても私的な内容になりえるため、運営者は日記を預からず、外へ送らない作りにしています。このページでは、その中身を具体的に説明します。</p>
+
+<section id="s1">
+<h2>1. 運営者が集めない情報、送らない情報</h2>
+<p>運営者は、日記の本文、日付、投稿の数、端末の情報、利用状況のいずれも集めません。サーバーも持っていません。ただし、あなたがご意見のメールを送ったときは、その中身（本文の下に入るアプリと Android のバージョンを含む）を受け取ります（8章）。</p>
+<ul>
+  <li>本アプリは、インターネットに接続する許可（INTERNET）を持っていません。アプリが自分で外へ通信することはできません</li>
+  <li>クラッシュ報告、利用状況の計測、広告、自動更新の仕組みは入れていません</li>
+  <li>あなたが送ったメールのほかに、運営者のもとに利用者の情報は届きません。そのため、運営者が情報を開示、訂正、削除することもできません（運営者の手元に情報がないためです）</li>
+</ul>
+</section>
+
+<section id="s2">
+<h2>2. 日記の保存先（あなたが選んだフォルダ）</h2>
+<p>日記は、利用者が選んだフォルダの中に、ふつうのファイル（Markdown 形式の .md ファイル）として保存されます。日記を消したときに移す先（<code>trash/</code> フォルダ）も、同じフォルダの中です。アプリの状態を記録する小さなファイル（<code>data/</code> フォルダの中）も、同じフォルダに保存されます。このファイルには、日記を書いた日の一覧（日付だけ）が入ります。本文は入りません。木の育ちや動物は、この日の一覧から計算して出すので、別には記録しません。お気に入りの印も、同じ <code>data/</code> フォルダの中の別のファイル（<code>favorites.json</code>）に、日記のファイルの名前と、お気に入りに入れたか・外したかと、その時刻だけを保存します。本文は入りません。いまのバージョンでは、そのほかの設定を、フォルダには保存しません。</p>
+<p>日記にそえた写真は、同じフォルダの直下の <code>photos/</code> フォルダに、JPEG のファイルとして保存されます。日記を「ゴミ箱へ移す」ときも、写真は <code>photos/</code> に残ります。アプリは、<code>photos/</code> の中の写真を、移さず、消さず、名前も変えません。</p>
+<p>書くときに選んだ気分（「おだやか」など6つの言葉から1つ。選ばなくてもかまいません）は、その日記のファイルの頭に1行で書かれます。ほかのアプリでも読めます。</p>
+<ul>
+  <li>ファイルは、ファイルアプリなど、ほかのアプリからも読めます</li>
+  <li>設定の画面から、保存するフォルダを選び直せます。別のフォルダに切り替えても、前のフォルダの日記は消えません。そのフォルダに残り、選び直せばまた読めます。切り替えたとき、アプリは前のフォルダを使う許可を Android に返します（日記のファイルには何もしません）</li>
+  <li>端末の中のフォルダを選んだ場合、日記は端末の外へ出ません</li>
+  <li><strong>Google ドライブなどのクラウドの同期フォルダを選んだ場合、日記は、そのサービスの提供元に保存されます。</strong>同期は提供元のアプリが行います。本アプリが送るわけではありません。その扱いは、提供元の規約とプライバシーポリシーによります</li>
+  <li>クラウドの同期フォルダを使うとき、オフラインで書いた日記は、提供元のアプリがネットにつながったときに送られます。送られる前に提供元のアプリを消すと、失われることがあります</li>
+  <li>フォルダを選ぶ画面は Android の仕組み（Storage Access Framework）です。本アプリが見られるのは、利用者が選んだフォルダだけです</li>
+</ul>
+</section>
+
+<section id="s3">
+<h2>3. 端末の中に置くもの</h2>
+<p>本アプリは、動くために次のものを端末の中に置きます。どれも運営者へは送られません。自動バックアップと、端末から端末への移行（Android 12 以降）の対象からも外しています。本アプリを消すと、これらも消えます。</p>
+<table>
+  <thead><tr><th scope="col">置くもの</th><th scope="col">中身</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">フォルダの場所</th><td>選んだフォルダの場所と、そのフォルダを使う許可</td></tr>
+    <tr><th scope="row">一覧の控え（キャッシュ）</th><td>日記のファイルの名前と大きさの一覧、日記を書いた日の一覧、前に知らせた木の育ち具合と来た動物の控え（<code>treeSeen</code>。「木が育ちました」の知らせを2回出さないため）、一覧の読みにかかった時間など。<strong>本文は入れません</strong>。消えても、フォルダから作り直せます（日の一覧は、フォルダの状態ファイルにもあります）</td></tr>
+    <tr><th scope="row">確定した日の控え</th><td>日記を書いた日の一覧の写し（日付だけ）。ネットにつながらない間に日をまたいでも、木が縮まないようにするため。本文は入りません</td></tr>
+    <tr><th scope="row">書きかけ</th><td>保存できていない書きかけの文（1件）と、選んだ気分、それに付けた写真1枚（小さくして位置情報などを消したもの。撮った直後の写真も、小さくするまでの間だけ置きます）。保存できたら消えます。アプリ専用の領域に置き、ほかのアプリからは読めません</td></tr>
+    <tr><th scope="row">写真の場所の控え</th><td>写真のファイルの名前と、フォルダの中の場所の一覧。写真そのものは入れません。消えても、フォルダから作り直せます</td></tr>
+    <tr><th scope="row">お気に入りの控え</th><td>お気に入りに入れた日記のファイルの名前と、お気に入りに入れたか・外したかと、その時刻。本文は入りません。フォルダにまだ書けていないお気に入りの印（ネットにつながらない間に押したものなど）は、書けるまでここにだけあります。消えても、書けていた分はフォルダから作り直せます</td></tr>
+    <tr><th scope="row">検索の控え</th><td>検索のための、日記の文とタグと気分の写し。アプリ専用の領域に置き、ほかのアプリからは読めません。消えても、フォルダから作り直せます（設定の画面の「検索の控えを作り直す」）</td></tr>
+    <tr><th scope="row">鍵の設定</th><td>鍵の方式（パスコード＋生体認証、または鍵なし）。パスコードは、そのままでなく、変換した値（ハッシュ）で保管します</td></tr>
+  </tbody>
+</table>
+</section>
+
+<section id="s4">
+<h2>4. 使う許可とその理由</h2>
+<p>製品版が使う許可は次のとおりです。</p>
+<table>
+  <thead><tr><th scope="col">許可</th><th scope="col">理由</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">生体認証（USE_BIOMETRIC、<wbr>USE_FINGERPRINT）</th><td>鍵を「生体認証」にしたとき、アプリを開く確認に指紋や顔を使うため。指紋や顔の情報は、Android が管理します。本アプリは、その情報を受け取りません（確認が通ったかどうかだけを受け取ります）</td></tr>
+    <tr><th scope="row">ネットワークの状態の確認（ACCESS_NETWORK_STATE）</th><td>端末が今ネットにつながっているかを、読むためだけに使います。クラウドの同期フォルダで、オフラインのときに日記の一覧が空に見えて、誤った表示をしないようにするためです。外へは何も送りません。インターネットへの接続の許可（INTERNET）とは別で、本アプリは INTERNET を持っていません</td></tr>
+  </tbody>
+</table>
+<p>位置情報、連絡先、カメラ、マイク、写真、端末内の全ファイルへのアクセス、広告 ID の許可は使いません。</p>
+<p>写真は、Android の写真の選択画面で選んだ1枚だけを受け取ります。撮るときは、端末のカメラのアプリを開きます。どちらも、写真やカメラの許可は使いません。写真は、小さくしてから、位置情報などの付いた情報を消して、あなたのフォルダの photos に保存します。カメラのアプリによっては、撮った写真をそのアプリの側にも残すことがあります。</p>
+</section>
+
+<section id="s5">
+<h2>5. 鍵が守る範囲</h2>
+<p>鍵は、アプリの画面を開くときの確認です。守るのは<strong>アプリの画面だけ</strong>です。</p>
+<ul>
+  <li>日記のファイルは、あなたのフォルダにあるふつうのファイルです。ファイルアプリなど、ほかのアプリから読めます。ファイルは暗号化していません</li>
+  <li>生体認証は、端末に登録された指紋や顔を使います。家族の指紋が登録されていれば、その人もアプリを開けます</li>
+  <li><strong>画面を守る仕組み</strong>：公開するバージョンでは、スクリーンショットと画面の録画ができません（Android の FLAG_SECURE）。ホームや別のアプリから開いた最近使ったアプリの一覧では、Sunosu の小さな画面は白か黒の無地になり、中身は見えません（Android の標準の守りです）
+    <ul>
+      <li>守れない場合があります。Sunosu の画面から直接スワイプして一覧に入ったときは、小さな画面に中身が見えます（あなた自身の操作なので、そのままにしています）。画面を別の画面に映す機能や、ほかの人がのぞき込むことは防げません</li>
+      <li>日記の内容は、この仕組みでも外へ送られません。画面を守る仕組みのオン・オフは、いまのバージョンにはありません</li>
+    </ul>
+  </li>
+  <li>入力欄では、キーボードが入力を学習しないように求めます。効くかどうかはキーボードによります</li>
+  <li>パスコードを忘れたときは、アプリを入れ直すと鍵を外せます。保存した日記は消えません（フォルダを選び直します）。まだ保存していない書きかけは消えます</li>
+</ul>
+</section>
+
+<section id="s5-2">
+<h2>5-2. 木と動物について</h2>
+<p>書いた日の数に応じて、アプリの中に木が育ち、動物が来ます。これは端末の中だけで計算します。使うのは、日記を書いた日の一覧（日付だけ）です。本文は読みません。ランキング、ほかの人との比較、共有の仕組みはありません。休んでも木は枯れません。</p>
+</section>
+
+<section id="s6">
+<h2>6. 子どもの利用</h2>
+<p>本アプリは、子どもを対象にしていません。また、運営者は、年齢を含め、利用者の情報を集めていません。</p>
+</section>
+
+<section id="s7">
+<h2>7. 改定</h2>
+<p>この文は、アプリの機能の変更などに合わせて改定することがあります。改定したら、このページを更新し、施行日を書き換えます。アプリに通信やデータの収集を足す場合は、事前にこのページとストアの説明を直します。</p>
+</section>
+
+<section id="s8">
+<h2>8. 連絡先</h2>
+<p><a href="mailto:sprt4apps+sunosu@gmail.com">sprt4apps+sunosu@gmail.com</a></p>
+<p>アプリの「ご意見・ご要望を送る」を押すと、あなたのメールのアプリが開き、本文の下に Sunosu と Android のバージョンが入ります。送る前に消せます。運営者が受け取るのは、あなたが送ったメールの中身とメールアドレスだけです。</p>
+<p>お問い合わせのメールは、返信とアプリの改善のためにだけ使います。</p>
+</section>
+
+<footer>Sunosu プライバシーポリシー　施行日：2026年12月22日</footer>
+</main>
+</body>
+</html>
